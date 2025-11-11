@@ -1,0 +1,98 @@
+{
+  "metrics": {
+    "Energy_kcal": {
+      "MAE_model": 0.09186274509803911,
+      "MSE_model": 1.7215078431372515,
+      "MAE_baseline": 136.87558252427186,
+      "MSE_baseline": 47112.851816990296,
+      "n_true": 206,
+      "n_model_valid": 204,
+      "n_baseline_valid": 206
+    },
+    "Carbs_g": {
+      "MAE_model": 0.02696078431372549,
+      "MSE_model": 0.1482843137254902,
+      "MAE_baseline": 9.234271844660194,
+      "MSE_baseline": 191.74104563106795,
+      "n_true": 206,
+      "n_model_valid": 204,
+      "n_baseline_valid": 206
+    },
+    "Protein_g": {
+      "MAE_model": 0.005392156862745096,
+      "MSE_model": 0.005931372549019605,
+      "MAE_baseline": 2.6668446601941747,
+      "MSE_baseline": 14.429021844660193,
+      "n_true": 206,
+      "n_model_valid": 204,
+      "n_baseline_valid": 206
+    },
+    "Fat_g": {
+      "MAE_model": 0.003333333333333332,
+      "MSE_model": 0.0022666666666666647,
+      "MAE_baseline": 13.339077669902915,
+      "MSE_baseline": 604.283258737864,
+      "n_true": 206,
+      "n_model_valid": 204,
+      "n_baseline_valid": 206
+    },
+    "Freesugar_g": {
+      "MAE_model": 0.0008823529411764714,
+      "MSE_model": 0.000158823529411765,
+      "MAE_baseline": 5.142378640776698,
+      "MSE_baseline": 80.12722475728154,
+      "n_true": 206,
+      "n_model_valid": 204,
+      "n_baseline_valid": 206
+    },
+    "Fibre_g": {
+      "MAE_model": 0.0009313725490196076,
+      "MSE_model": 0.0001769607843137254,
+      "MAE_baseline": 1.4567961165048544,
+      "MSE_baseline": 10.080629126213593,
+      "n_true": 206,
+      "n_model_valid": 204,
+      "n_baseline_valid": 206
+    },
+    "Cholestrol_mg": {
+      "MAE_model": 0.011034482758620665,
+      "MSE_model": 0.02471724137931023,
+      "MAE_baseline": 19.41364077669903,
+      "MSE_baseline": 1895.6970781553398,
+      "n_true": 206,
+      "n_model_valid": 203,
+      "n_baseline_valid": 206
+    },
+    "Calcium_mg": {
+      "MAE_model": 0.10774509803921564,
+      "MSE_model": 2.368237254901959,
+      "MAE_baseline": 49.42300970873788,
+      "MSE_baseline": 7613.555714563107,
+      "n_true": 206,
+      "n_model_valid": 204,
+      "n_baseline_valid": 206
+    }
+  },
+  "counts": {
+    "pred_valid": {
+      "Energy_kcal": 204,
+      "Carbs_g": 204,
+      "Protein_g": 204,
+      "Fat_g": 204,
+      "Freesugar_g": 204,
+      "Fibre_g": 204,
+      "Cholestrol_mg": 203,
+      "Calcium_mg": 204
+    },
+    "baseline_valid": {
+      "Energy_kcal": 206,
+      "Carbs_g": 206,
+      "Protein_g": 206,
+      "Fat_g": 206,
+      "Freesugar_g": 206,
+      "Fibre_g": 206,
+      "Cholestrol_mg": 206,
+      "Calcium_mg": 206
+    }
+  }
+}
