@@ -6,7 +6,7 @@ El objetivo es demostrar el funcionamiento de un pipeline básico de inferencia 
 ---
 
 ## 📁 Estructura del Proyecto
-
+```bash
 ├── data/
 │ └── foods.csv # Dataset usado para entrenamiento
 ├── embeddings/
@@ -17,7 +17,7 @@ El objetivo es demostrar el funcionamiento de un pipeline básico de inferencia 
 ├── requirements.txt # Dependencias del entorno
 └── README.md # Documento explicativo del proyecto
 
-
+```
 
 ---
 
